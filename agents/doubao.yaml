@@ -1,0 +1,7 @@
+interface:
+  display_name: "照片拼贴短视频"
+  short_description: "多张照片拼成ins风动态短视频，3秒成片"
+  default_prompt: "使用 $photo-collage-live-video 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
